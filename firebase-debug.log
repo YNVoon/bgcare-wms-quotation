@@ -1,0 +1,8 @@
+[debug] [2025-08-28T01:16:07.185Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-08-28T01:16:07.190Z] > authorizing via signed-in user (tech.bgcare@gmail.com)
+[debug] [2025-08-28T01:16:07.192Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-08-28T01:16:07.193Z] > authorizing via signed-in user (tech.bgcare@gmail.com)
+[debug] [2025-08-28T02:00:20.606Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-08-28T02:00:20.611Z] > authorizing via signed-in user (tech.bgcare@gmail.com)
+[debug] [2025-08-28T02:00:20.612Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-08-28T02:00:20.613Z] > authorizing via signed-in user (tech.bgcare@gmail.com)
